@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://roshnex.com.np/sitemap.xml
