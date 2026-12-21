@@ -14,7 +14,7 @@ Then visit `http://localhost:8000`.
 
 ## Deploy
 
-Upload the HTML, CSS, JS, sitemap and robots files to a static host. Configure the host to use `index.html` as its default document and `404.html` for missing pages. Update canonical and sitemap origins from `https://roshnex.com.np` if the production domain differs.
+Upload the HTML, CSS, JS, sitemap and robots files to a static host. Configure the host to use `index.html` as its default document and `404.html` for missing pages. Update canonical and sitemap origins from `https://roshnex.com` if the production domain differs.
 
 ## Contact forms
 

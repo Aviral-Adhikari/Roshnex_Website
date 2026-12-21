@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$siteOrigin = 'https://roshnex.com.np'
+$siteOrigin = 'https://roshnex.com'
 $pages = @()
 $seen = @()
 foreach ($file in Get-ChildItem -LiteralPath $PSScriptRoot -Recurse -File -Filter '*.html') {
