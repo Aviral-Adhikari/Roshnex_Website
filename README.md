@@ -37,6 +37,14 @@ Update page content in its corresponding HTML file. The homepage hero uses `hero
 
 This project includes crawlable static page content, unique metadata, canonical hints, structured data, robots.txt and an XML sitemap. To become eligible for search, publish it on a reachable HTTPS domain, verify that domain in Google Search Console, submit the sitemap and use URL Inspection to request indexing. Search engines control crawling, indexing and rankings; no website can guarantee immediate appearance for a query. Confirm that the canonical host configured in the files is the final live domain before deployment.
 
+Regenerate the sitemap after adding or removing pages:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\generate-sitemap.ps1
+```
+
+The generator reads canonical URLs from indexable HTML pages and uses each page file’s last modified date for `<lastmod>`.
+
 
 Run powershell -NoProfile -ExecutionPolicy Bypass -File .\update-site-footer.ps1 to restore the shared footer across all static pages after content generation. The footer links the iFiCode Inclusive brand attribution to https://ificode.com/.
 
